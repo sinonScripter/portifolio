@@ -170,6 +170,39 @@ export const translations = {
       copy: "Made with love © 2026 Leonardo Moreno",
       copyChristmas: "Made with love 🎄 © 2026 Leonardo Moreno",
     },
+    leetcode: {
+      eyebrow: "Diário de Humildade · LeetCode",
+      titlePrefix: "O LeetCode me deixou ",
+      titleHighlight: "humilde",
+      description:
+        "Ele olha na minha cara, coloca a tag \"Easy\" e eu levo um tempo considerável encarando a tela repensando todas as minhas escolhas de vida — até um simples Two Sum virar jornada épica.",
+      badges: [
+        "Nível: Easy (segundo ele)",
+        "Tempo: 5 min → Real: 47 min",
+        "Big O: O(fé)",
+      ],
+      problemTitle: "1. Two Sum",
+      difficulty: "Easy",
+      codeComment: "// tentativa #4 — juro que agora vai",
+      runButton: "Rodar código",
+      results: [
+        {
+          status: "Wrong Answer",
+          detail: "Esqueci de dar return no resultado 😅",
+          tone: "warn",
+        },
+        {
+          status: "Time Limit Exceeded",
+          detail: "Dois for aninhados na força do ódio 🔥",
+          tone: "warn",
+        },
+        {
+          status: "Accepted!",
+          detail: "Passou! Beats 4.2% (não me pergunte como) 🎉",
+          tone: "ok",
+        },
+      ],
+    },
     rightClick: "feito com muito amor @2026💙",
     rightClickChristmas: "feito com muito amor 🎄 @2026💙",
   },
@@ -341,6 +374,39 @@ export const translations = {
       desktopHint: "This site is best viewed on a desktop computer.",
       copy: "Made with love © 2026 Leonardo Moreno",
       copyChristmas: "Made with love 🎄 © 2026 Leonardo Moreno",
+    },
+    leetcode: {
+      eyebrow: "Humility Log · LeetCode",
+      titlePrefix: "LeetCode kept me ",
+      titleHighlight: "humble",
+      description:
+        "It looks me straight in the eye, slaps an \"Easy\" tag on the problem, and I still take a considerable amount of time staring at the screen questioning my life choices — turning a simple Two Sum into a full boss fight.",
+      badges: [
+        "Difficulty: Easy (allegedly)",
+        "Est: 5 min → Actual: 47 min",
+        "Big O: O(hope)",
+      ],
+      problemTitle: "1. Two Sum",
+      difficulty: "Easy",
+      codeComment: "// attempt #4 — this time for real",
+      runButton: "Run code",
+      results: [
+        {
+          status: "Wrong Answer",
+          detail: "Forgot to actually return the result 😅",
+          tone: "warn",
+        },
+        {
+          status: "Time Limit Exceeded",
+          detail: "Nested loops powered by pure stubbornness 🔥",
+          tone: "warn",
+        },
+        {
+          status: "Accepted!",
+          detail: "Passed! Beats 4.2% (please don't ask how) 🎉",
+          tone: "ok",
+        },
+      ],
     },
     rightClick: "made with lots of love @2026💙",
     rightClickChristmas: "made with lots of love 🎄 @2026💙",

@@ -1,0 +1,114 @@
+.theme-transition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.theme-transition-sweep {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 170vmax;
+  height: 170vmax;
+  transform: translate(-50%, 110%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  animation: theme-astro-sweep 10s cubic-bezier(0.42, 0, 0.2, 1) forwards;
+}
+
+.theme-transition-overlay.to-dark .theme-transition-sweep {
+  background: radial-gradient(
+    circle at 50% 45%,
+    #2a3358 0%,
+    #141a30 28%,
+    #0b0f1f 55%,
+    #05070f 100%
+  );
+  box-shadow:
+    0 0 120px 60px rgba(20, 30, 70, 0.55),
+    0 0 260px 120px rgba(8, 12, 28, 0.7);
+}
+
+.theme-transition-overlay.to-light .theme-transition-sweep {
+  background: radial-gradient(
+    circle at 50% 45%,
+    #fffbe8 0%,
+    #ffe9a8 28%,
+    #ffd06a 55%,
+    #ffbe4a 100%
+  );
+  box-shadow:
+    0 0 120px 60px rgba(255, 220, 120, 0.55),
+    0 0 260px 120px rgba(255, 200, 90, 0.45);
+}
+
+.celestial-astro {
+  width: min(58vmin, 520px);
+  height: min(58vmin, 520px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: -8vmax;
+}
+
+.celestial-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.astro-moon .celestial-svg {
+  filter: drop-shadow(0 0 30px rgba(200, 220, 255, 0.55)) drop-shadow(0 0 80px rgba(140, 170, 255, 0.25));
+}
+
+.astro-sun .celestial-svg {
+  filter: drop-shadow(0 0 40px rgba(255, 220, 120, 0.8)) drop-shadow(0 0 100px rgba(255, 180, 60, 0.45));
+}
+
+.sun-rays {
+  transform-origin: 100px 100px;
+  animation: sun-rays-spin 8s linear infinite;
+}
+
+.celestial-trail {
+  display: none;
+}
+
+@keyframes theme-astro-sweep {
+  0% {
+    transform: translate(-50%, 110%);
+  }
+  35% {
+    transform: translate(-50%, -50%);
+  }
+  65% {
+    transform: translate(-50%, -50%);
+  }
+  100% {
+    transform: translate(-50%, -210%);
+  }
+}
+
+@keyframes sun-rays-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-transition-sweep {
+    animation-duration: 10.01ms;
+  }
+  .sun-rays {
+    animation: none;
+  }
+}

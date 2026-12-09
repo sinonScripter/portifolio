@@ -3,6 +3,7 @@
 import "./home.css";
 import RightClickLove from "../components/RightClickLove";
 import ChristmasOrnaments from "../components/ChristmasOrnaments";
+import LeetCodeSection from "../components/LeetCodeSection";
 import Link from "next/link";
 import ScrollReveal from "../components/ScrollReveal";
 import { useLanguage } from "../components/LanguageProvider";
@@ -150,6 +151,9 @@ export default function Home() {
 
         </div>
       </section>
+
+      <LeetCodeSection />
+
       <RightClickLove />
 
     </main>
