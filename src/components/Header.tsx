@@ -257,7 +257,7 @@ export default function Header() {
         <Link href="/about">{t.header.about}</Link>
 
         <a
-          href="https://drive.google.com/file/d/1VgISaxxBWiByiMJL8QHE2SzJsgQ2zxaj/view?usp=sharing"
+          href="https://drive.google.com/file/d/1-z8b7WYMdzV_c7Nkgp_mGFv15jxZw9Ll/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
         >
