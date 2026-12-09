@@ -1,9 +1,15 @@
+"use client";
+
 import "./vyver.css";
 import Image from "next/image";
 import RightClickLove from "../../../components/RightClickLove";
 import ScrollReveal from "../../../components/ScrollReveal";
+import { useLanguage } from "../../../components/LanguageProvider";
 
 export default function VyverCase() {
+  const { t } = useLanguage();
+  const { vyverCase } = t;
+
   return (
     <main className="case">
 
@@ -25,93 +31,49 @@ export default function VyverCase() {
           <img src="public/assets/Screenshot_8.png" alt="" />
 
           <p className="case-lead">
-            Plataforma mobile criada para facilitar a experiência de pessoas em
-            baladas, permitindo compra de ingressos, bebidas e interações sociais
-            diretamente pelo aplicativo.
+            {vyverCase.lead}
           </p>
 
           <div className="case-info">
             <div>
-              <h4>Entregáveis</h4>
-              <p>Frontend Mobile</p>
-              <p>Interfaces</p>
+              <h4>{vyverCase.info.deliverablesTitle}</h4>
+              {vyverCase.info.deliverables.map((item, idx) => (
+                <p key={idx}>{item}</p>
+              ))}
             </div>
 
             <div>
-              <h4>Ferramentas</h4>
-              <p>React Native</p>
-              <p>TypeScript</p>
+              <h4>{vyverCase.info.toolsTitle}</h4>
+              {vyverCase.info.tools.map((item, idx) => (
+                <p key={idx}>{item}</p>
+              ))}
             </div>
 
             <div>
-              <h4>Status</h4>
-              <p>Em produção</p>
-              <p>App Store & Play Store</p>
+              <h4>{vyverCase.info.statusTitle}</h4>
+              {vyverCase.info.status.map((item, idx) => (
+                <p key={idx}>{item}</p>
+              ))}
             </div>
 
             <div>
-              <h4>Equipe</h4>
-              <p>1 Dev Frontend</p>
-              <p>1 Dev Sênior</p>
+              <h4>{vyverCase.info.teamTitle}</h4>
+              {vyverCase.info.team.map((item, idx) => (
+                <p key={idx}>{item}</p>
+              ))}
             </div>
           </div>
         </section>
       </ScrollReveal>
 
-      {/* SECTION */}
-      <ScrollReveal yOffset={30}>
-        <section className="case-section">
-          <h2>Desafio</h2>
-
-          <p>
-            Antes da Vyver, pedidos de bebidas e controle de acesso em baladas
-            geravam filas intermináveis e tumulto. O desafio era criar uma
-            experiência clara, rápida e acessível, mesmo para usuários com pouca
-            familiaridade com tecnologia.
-          </p>
-        </section>
-      </ScrollReveal>
-
-      {/* SECTION */}
-      <ScrollReveal yOffset={30}>
-        <section className="case-section">
-          <h2>Contexto do projeto</h2>
-
-          <p>
-            A Vyver é uma plataforma mobile voltada ao público jovem, permitindo a
-            compra e transferência de ingressos, pedidos de bebidas pelo app e um
-            sistema de conexão social baseado em popularidade dentro das baladas.
-          </p>
-        </section>
-      </ScrollReveal>
-
-      {/* SECTION */}
-      <ScrollReveal yOffset={30}>
-        <section className="case-section">
-          <h2>Meu papel</h2>
-
-          <p>
-            Atuei como desenvolvedor responsável por 100% do frontend da aplicação.
-            Minha atuação foi focada na implementação fiel das interfaces, criação
-            de fluxos claros e atenção à experiência do usuário.
-          </p>
-        </section>
-      </ScrollReveal>
-
-      {/* SECTION */}
-      <ScrollReveal yOffset={30}>
-        <section className="case-section">
-          <h2>Aprendizados</h2>
-
-          <p>
-            Este foi um dos meus primeiros projetos reais em uma empresa. Aprendi
-            que entender o problema e planejar o desenvolvimento é tão importante
-            quanto o código. Mesmo com o projeto atrasado, ficou claro que sair
-            codando sem estratégia compromete a experiência, a escalabilidade e o
-            foco da equipe.
-          </p>
-        </section>
-      </ScrollReveal>
+      {vyverCase.sections.map((section) => (
+        <ScrollReveal key={section.title} yOffset={30}>
+          <section className="case-section">
+            <h2>{section.title}</h2>
+            <p>{section.text}</p>
+          </section>
+        </ScrollReveal>
+      ))}
 
       <RightClickLove />
     </main>

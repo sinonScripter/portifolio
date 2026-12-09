@@ -1,8 +1,13 @@
+"use client";
+
 import "./about.css";
 import RightClickLove from "../../components/RightClickLove";
 import ScrollReveal from "../../components/ScrollReveal";
+import { useLanguage } from "../../components/LanguageProvider";
 
 export default function About() {
+  const { t } = useLanguage();
+
   return (
     <main className="about">
 
@@ -10,33 +15,16 @@ export default function About() {
       <section className="about-hero">
         <ScrollReveal duration={0.8} yOffset={30}>
           <div className="about-text">
-            <span className="about-eyebrow">Sobre mim</span>
+            <span className="about-eyebrow">{t.about.eyebrow}</span>
 
             <h1 className="about-title">
-              Conheça mais <span>sobre Leonardo</span>
+              {t.about.titlePrefix}
+              <span>{t.about.titleHighlight}</span>
             </h1>
 
-            <p>
-              Sou Frontend Engineer com foco em construir interfaces claras,
-              performáticas e centradas no usuário. Atuo há alguns anos
-              desenvolvendo produtos digitais para empresas e projetos de impacto
-              real, sempre buscando equilíbrio entre qualidade técnica e
-              experiência.
-            </p>
-
-            <p>
-              Ao longo da minha trajetória, trabalhei em projetos mobile e web,
-              desde sistemas internos até aplicações usadas por milhares de
-              pessoas. Acredito que escrever código é também resolver problemas
-              humanos — entender o contexto, simplificar fluxos e tomar decisões
-              conscientes.
-            </p>
-
-            <p>
-              Gosto de ambientes colaborativos, aprendizado contínuo e desafios
-              que exigem pensamento crítico. Curiosidade e responsabilidade são o
-              que guiam meu trabalho diariamente.
-            </p>
+            {t.about.paragraphs.map((paragraph, idx) => (
+              <p key={idx}>{paragraph}</p>
+            ))}
           </div>
         </ScrollReveal>
 
@@ -44,7 +32,7 @@ export default function About() {
           <div className="about-media">
             <img
               src="/assets/aboutme.png"
-              alt="Leonardo trabalhando"
+              alt={t.about.imageAlt}
             />
           </div>
         </ScrollReveal>

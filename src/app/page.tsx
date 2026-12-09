@@ -1,33 +1,39 @@
+"use client";
+
 import "./home.css";
 import RightClickLove from "../components/RightClickLove";
+import ChristmasOrnaments from "../components/ChristmasOrnaments";
 import Link from "next/link";
 import ScrollReveal from "../components/ScrollReveal";
-
-import Footer from "../components/Footer";
+import { useLanguage } from "../components/LanguageProvider";
+import { useChristmasSeason } from "../utils/christmas";
 
 export default function Home() {
+  const { t } = useLanguage();
+  const isChristmas = useChristmasSeason();
 
   return (
     <main className="home">
 
       {/* ===== home ===== */}
       <section className="hero">
+        {isChristmas && <ChristmasOrnaments />}
         <ScrollReveal duration={0.8} yOffset={30}>
           <div className="hero-text">
             <h1>
-              Oi, eu sou o Leo, <span className="highlight">Desenvolvedor Front-end</span><br />
-              apaixonado por animação e UX / UI
+              {t.home.heroGreeting}
+              <span className="highlight">{t.home.heroHighlight}</span>
+              <br />
+              {t.home.heroRest}
             </h1>
 
-            <p>
-              Eu projeto e construo interfaces focadas em clareza, desempenho e interação centrada no ser humano.
-            </p>
+            <p>{t.home.heroSubtitle}</p>
           </div>
         </ScrollReveal>
 
         <ScrollReveal delay={0.2} duration={0.8} yOffset={30}>
           <div className="hero-media">
-            <img src="/hero.gif" alt="Visual motion" />
+            <img src="/hero.gif" alt={t.home.heroMediaAlt} />
           </div>
         </ScrollReveal>
       </section>
@@ -55,14 +61,13 @@ export default function Home() {
                     className="project-title"
                     style={{ viewTransitionName: "vyver-title" }}
                   >
-                    Vyver
+                    {t.home.projects.vyver.title}
                   </h3>
 
-                  <span className="project-meta">Vyver · Shipped · 2024</span>
+                  <span className="project-meta">{t.home.projects.vyver.meta}</span>
 
                   <p className="project-description">
-                    Atuei no design e desenvolvimento de interfaces mobile, criando
-                    fluxos e componentes focados na experiência do usuário.
+                    {t.home.projects.vyver.description}
                   </p>
                 </div>
               </div>
@@ -85,13 +90,12 @@ export default function Home() {
                   </div>
 
                   <div className="project-content">
-                    <h3 className="project-title">Porto APP</h3>
+                    <h3 className="project-title">{t.home.projects.porto.title}</h3>
                     <span className="project-meta">
-                      Porto Seguro · Private · 2023
+                      {t.home.projects.porto.meta}
                     </span>
                     <p className="project-description">
-                      Atuei no sistema interno Toaki Web, resolvendo chamados técnicos e
-                      implementando melhorias e novas funcionalidades para suporte operacional.
+                      {t.home.projects.porto.description}
                     </p>
                   </div>
                 </div>
@@ -113,11 +117,10 @@ export default function Home() {
                 </div>
 
                 <div className="project-content">
-                  <h3 className="project-title">ANB Club</h3>
-                  <span className="project-meta">ANB · Private · 2024</span>
+                  <h3 className="project-title">{t.home.projects.anb.title}</h3>
+                  <span className="project-meta">{t.home.projects.anb.meta}</span>
                   <p className="project-description">
-                    Refatorei todo o frontend do site, reorganizando a base de código e
-                    melhorando performance, manutenção e consistência visual da aplicação.
+                    {t.home.projects.anb.description}
                   </p>
                 </div>
               </div>
@@ -133,13 +136,12 @@ export default function Home() {
                 </div>
 
                 <div className="project-content">
-                  <h3 className="project-title">Scooby Doo Cadê Você</h3>
+                  <h3 className="project-title">{t.home.projects.scooby.title}</h3>
                   <span className="project-meta">
-                    Projeto Voluntário · Concept · 2024
+                    {t.home.projects.scooby.meta}
                   </span>
                   <p className="project-description">
-                    Projeto voluntário criado para ajudar vítimas do Rio Grande do Sul a
-                    localizar e reencontrar seus animais perdidos após as enchentes.
+                    {t.home.projects.scooby.description}
                   </p>
                 </div>
               </div>

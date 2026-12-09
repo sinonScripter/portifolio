@@ -1,0 +1,348 @@
+export type Language = "pt" | "en";
+
+export const translations = {
+  pt: {
+    header: {
+      home: "Home",
+      about: "About",
+      resume: "Resume",
+      switchToLangLabel: "Switch website to English",
+      toggleButtonText: "EN",
+    },
+    home: {
+      heroGreeting: "Oi, eu sou o Leo, ",
+      heroHighlight: "Desenvolvedor Front-end",
+      heroRest: "apaixonado por animação e UX / UI",
+      heroSubtitle:
+        "Eu projeto e construo interfaces focadas em clareza, desempenho e interação centrada no ser humano.",
+      heroMediaAlt: "Animação visual",
+      projects: {
+        vyver: {
+          title: "Vyver",
+          meta: "Vyver · Shipped · 2024",
+          description:
+            "Atuei no design e desenvolvimento de interfaces mobile, criando fluxos e componentes focados na experiência do usuário.",
+        },
+        porto: {
+          title: "Porto APP",
+          meta: "Porto Seguro · Private · 2023",
+          description:
+            "Atuei no sistema interno Toaki Web, resolvendo chamados técnicos e implementando melhorias e novas funcionalidades para suporte operacional.",
+        },
+        anb: {
+          title: "ANB Club",
+          meta: "ANB · Private · 2024",
+          description:
+            "Refatorei todo o frontend do site, reorganizando a base de código e melhorando performance, manutenção e consistência visual da aplicação.",
+        },
+        scooby: {
+          title: "Scooby Doo Cadê Você",
+          meta: "Projeto Voluntário · Concept · 2024",
+          description:
+            "Projeto voluntário criado para ajudar vítimas do Rio Grande do Sul a localizar e reencontrar seus animais perdidos após as enchentes.",
+        },
+      },
+    },
+    about: {
+      eyebrow: "Sobre mim",
+      titlePrefix: "Conheça mais ",
+      titleHighlight: "sobre Leonardo",
+      paragraphs: [
+        "Sou Frontend Engineer com foco em construir interfaces claras, performáticas e centradas no usuário. Atuo há alguns anos desenvolvendo produtos digitais para empresas e projetos de impacto real, sempre buscando equilíbrio entre qualidade técnica e experiência.",
+        "Ao longo da minha trajetória, trabalhei em projetos mobile e web, desde sistemas internos até aplicações usadas por milhares de pessoas. Acredito que escrever código é também resolver problemas humanos — entender o contexto, simplificar fluxos e tomar decisões conscientes.",
+        "Gosto de ambientes colaborativos, aprendizado contínuo e desafios que exigem pensamento crítico. Curiosidade e responsabilidade são o que guiam meu trabalho diariamente.",
+      ],
+      imageAlt: "Leonardo trabalhando",
+    },
+    vyverCase: {
+      lead: "Plataforma mobile criada para facilitar a experiência de pessoas em baladas, permitindo compra de ingressos, bebidas e interações sociais diretamente pelo aplicativo.",
+      info: {
+        deliverablesTitle: "Entregáveis",
+        deliverables: ["Frontend Mobile", "Interfaces"],
+        toolsTitle: "Ferramentas",
+        tools: ["React Native", "TypeScript"],
+        statusTitle: "Status",
+        status: ["Em produção", "App Store & Play Store"],
+        teamTitle: "Equipe",
+        team: ["1 Dev Frontend", "1 Dev Sênior"],
+      },
+      sections: [
+        {
+          title: "Desafio",
+          text: "Antes da Vyver, pedidos de bebidas e controle de acesso em baladas geravam filas intermináveis e tumulto. O desafio era criar uma experiência clara, rápida e acessível, mesmo para usuários com pouca familiaridade com tecnologia.",
+        },
+        {
+          title: "Contexto do projeto",
+          text: "A Vyver é uma plataforma mobile voltada ao público jovem, permitindo a compra e transferência de ingressos, pedidos de bebidas pelo app e um sistema de conexão social baseado em popularidade dentro das baladas.",
+        },
+        {
+          title: "Meu papel",
+          text: "Atuei como desenvolvedor responsável por 100% do frontend da aplicação. Minha atuação foi focada na implementação fiel das interfaces, criação de fluxos claros e atenção à experiência do usuário.",
+        },
+        {
+          title: "Aprendizados",
+          text: "Este foi um dos meus primeiros projetos reais em uma empresa. Aprendi que entender o problema e planejar o desenvolvimento é tão importante quanto o código. Mesmo com o projeto atrasado, ficou claro que sair codando sem estratégia compromete a experiência, a escalabilidade e o foco da equipe.",
+        },
+      ],
+    },
+    scoobyCase: {
+      title: "Scooby Cadê Você",
+      description:
+        "Site criado durante as enchentes no Rio Grande do Sul com o objetivo de ajudar pessoas a reencontrarem seus animais perdidos em um momento de extrema urgência.",
+      meta: ["Frontend Engineering", "Projeto Voluntário", "React · TypeScript", "2024"],
+      info: [
+        {
+          title: "Contexto",
+          lines: ["Enchentes no RS", "Projeto voluntário"],
+        },
+        {
+          title: "Público",
+          lines: ["Vítimas das enchentes", "Protetores e abrigos"],
+        },
+        {
+          title: "Meu papel",
+          lines: ["Frontend Engineer", "Responsável por 100% do front-end"],
+        },
+        {
+          title: "Impacto",
+          lines: ["+100 mil usuários", "+76 mil animais encontrados"],
+        },
+      ],
+      sections: [
+        {
+          title: "Contexto",
+          paragraphs: [
+            "Durante as enchentes no Rio Grande do Sul, milhares de famílias foram afetadas e muitos animais acabaram se perdendo. As informações sobre animais desaparecidos estavam espalhadas em redes sociais, imagens e mensagens sem padrão, dificultando qualquer tentativa de reencontro.",
+            "O Scooby Cadê Você surgiu como uma iniciativa voluntária de um grupo de desenvolvedores com o objetivo de criar uma solução simples, rápida e acessível para centralizar essas informações.",
+          ],
+        },
+        {
+          title: "O problema",
+          paragraphs: [
+            "O principal desafio era criar uma plataforma que pudesse ser utilizada por pessoas em situação emocional delicada, muitas delas com pouca ou nenhuma familiaridade com tecnologia.",
+            "Além disso, o fator tempo era crítico. Cada segundo importava para que animais fossem reencontrados o mais rápido possível.",
+          ],
+        },
+        {
+          title: "A solução",
+          paragraphs: [
+            "A plataforma permitia que usuários cadastrassem animais perdidos ou encontrados, inserindo informações detalhadas como nome, idade, cor, raça, peso e características visuais, além do upload de imagens.",
+            "O sistema realizava uma varredura no banco de dados para identificar se aquele animal já havia sido registrado anteriormente, facilitando o processo de identificação e reencontro.",
+          ],
+        },
+        {
+          title: "Meu papel",
+          paragraphs: [
+            "Trabalhei em uma equipe de 9 desenvolvedores e fui responsável por 100% do frontend da aplicação, desenvolvendo todas as interfaces e fluxos do sistema.",
+            "Meu foco foi garantir uma experiência simples, clara e acessível, priorizando a usabilidade em um momento de alta pressão emocional.",
+          ],
+        },
+        {
+          title: "Desafios",
+          paragraphs: [
+            "O maior desafio foi pensar uma UX extremamente simples para pessoas que nunca haviam utilizado um sistema digital, garantindo que qualquer pessoa conseguisse cadastrar ou buscar um animal sem dificuldades.",
+            "Outro ponto crítico foi a tomada de decisões rápidas, já que o sistema estava sendo utilizado enquanto ainda evoluía.",
+          ],
+        },
+        {
+          title: "Tecnologias",
+          paragraphs: [
+            "React, TypeScript, Radix Primitives, shadcn/ui, TanStack React Query, Axios, React Hook Form, Zod, Lucide React, Tailwind CSS e React Router DOM.",
+          ],
+        },
+        {
+          title: "Resultado",
+          paragraphs: [
+            "O projeto teve um impacto real e significativo. Aproximadamente 100 mil pessoas utilizaram a plataforma e mais de 76 mil animais foram reencontrados.",
+          ],
+        },
+        {
+          title: "Aprendizados",
+          paragraphs: [
+            "Esse projeto reforçou a importância da empatia, responsabilidade, simplicidade e impacto real do código. Aprendi que, em situações críticas, decisões rápidas e foco no problema certo fazem toda a diferença.",
+          ],
+        },
+      ],
+    },
+    footer: {
+      heading: "Nice to see you here!",
+      desktopHint: "Este site é melhor visualizado em um computador.",
+      copy: "Made with love © 2026 Leonardo Moreno",
+      copyChristmas: "Made with love 🎄 © 2026 Leonardo Moreno",
+    },
+    rightClick: "feito com muito amor @2026💙",
+    rightClickChristmas: "feito com muito amor 🎄 @2026💙",
+  },
+  en: {
+    header: {
+      home: "Home",
+      about: "About",
+      resume: "Resume",
+      switchToLangLabel: "Mudar site para português",
+      toggleButtonText: "PT",
+    },
+    home: {
+      heroGreeting: "Hi, I'm Leo, ",
+      heroHighlight: "Front-end Developer",
+      heroRest: "passionate about motion and UX / UI",
+      heroSubtitle:
+        "I design and build interfaces focused on clarity, performance, and human-centered interaction.",
+      heroMediaAlt: "Visual motion",
+      projects: {
+        vyver: {
+          title: "Vyver",
+          meta: "Vyver · Shipped · 2024",
+          description:
+            "Worked on mobile interface design and development, creating user flows and components focused on user experience.",
+        },
+        porto: {
+          title: "Porto APP",
+          meta: "Porto Seguro · Private · 2023",
+          description:
+            "Worked on the internal Toaki Web system, resolving technical tickets and implementing improvements and new features for operational support.",
+        },
+        anb: {
+          title: "ANB Club",
+          meta: "ANB · Private · 2024",
+          description:
+            "Refactored the entire website frontend, reorganizing the codebase and improving performance, maintainability, and visual consistency.",
+        },
+        scooby: {
+          title: "Scooby Doo Cadê Você",
+          meta: "Volunteer Project · Concept · 2024",
+          description:
+            "Volunteer project created to help victims of the Rio Grande do Sul floods locate and reunite with their lost pets.",
+        },
+      },
+    },
+    about: {
+      eyebrow: "About me",
+      titlePrefix: "Learn more ",
+      titleHighlight: "about Leonardo",
+      paragraphs: [
+        "I am a Frontend Engineer focused on building clear, high-performance, user-centered interfaces. Over the past few years, I have been developing digital products for companies and real-impact projects, always seeking a balance between technical quality and user experience.",
+        "Throughout my journey, I have worked on mobile and web projects, from internal systems to applications used by thousands of people. I believe writing code is also about solving human problems — understanding context, simplifying flows, and making thoughtful decisions.",
+        "I enjoy collaborative environments, continuous learning, and challenges that require critical thinking. Curiosity and accountability are what guide my work every day.",
+      ],
+      imageAlt: "Leonardo working",
+    },
+    vyverCase: {
+      lead: "Mobile platform created to improve the nightlife experience, allowing users to buy tickets, order drinks, and interact socially directly through the app.",
+      info: {
+        deliverablesTitle: "Deliverables",
+        deliverables: ["Mobile Frontend", "Interfaces"],
+        toolsTitle: "Tools",
+        tools: ["React Native", "TypeScript"],
+        statusTitle: "Status",
+        status: ["In production", "App Store & Play Store"],
+        teamTitle: "Team",
+        team: ["1 Frontend Dev", "1 Senior Dev"],
+      },
+      sections: [
+        {
+          title: "Challenge",
+          text: "Before Vyver, drink orders and entry control at clubs caused endless lines and crowding. The challenge was to create a clear, fast, and accessible experience, even for users with little familiarity with technology.",
+        },
+        {
+          title: "Project context",
+          text: "Vyver is a mobile platform aimed at a young audience, enabling ticket purchases and transfers, in-app drink orders, and a social connection system based on popularity inside venues.",
+        },
+        {
+          title: "My role",
+          text: "I worked as the developer responsible for 100% of the application's frontend. My work focused on faithful UI implementation, creating clear flows, and paying close attention to user experience.",
+        },
+        {
+          title: "Learnings",
+          text: "This was one of my first real projects at a company. I learned that understanding the problem and planning development is just as important as writing code. Even with a tight schedule, it became clear that jumping into code without a strategy compromises user experience, scalability, and team focus.",
+        },
+      ],
+    },
+    scoobyCase: {
+      title: "Scooby Cadê Você",
+      description:
+        "Website created during the floods in Rio Grande do Sul to help people reunite with their lost pets during a moment of extreme urgency.",
+      meta: ["Frontend Engineering", "Volunteer Project", "React · TypeScript", "2024"],
+      info: [
+        {
+          title: "Context",
+          lines: ["RS Floods", "Volunteer project"],
+        },
+        {
+          title: "Audience",
+          lines: ["Flood victims", "Rescuers and shelters"],
+        },
+        {
+          title: "My role",
+          lines: ["Frontend Engineer", "Responsible for 100% of frontend"],
+        },
+        {
+          title: "Impact",
+          lines: ["100k+ users", "76k+ pets reunited"],
+        },
+      ],
+      sections: [
+        {
+          title: "Context",
+          paragraphs: [
+            "During the floods in Rio Grande do Sul, thousands of families were affected and many pets went missing. Information about lost animals was scattered across social media, images, and unformatted messages, making reunions difficult.",
+            "Scooby Cadê Você emerged as a volunteer initiative by a group of developers aiming to build a simple, fast, and accessible solution to centralize that information.",
+          ],
+        },
+        {
+          title: "The problem",
+          paragraphs: [
+            "The main challenge was building a platform that could be used by people in a fragile emotional state, many of them with little or no familiarity with technology.",
+            "In addition, time was critical. Every second mattered so that pets could be reunited as quickly as possible.",
+          ],
+        },
+        {
+          title: "The solution",
+          paragraphs: [
+            "The platform allowed users to register lost or found pets by entering detailed information such as name, age, color, breed, weight, and visual traits, along with photo uploads.",
+            "The system scanned the database to check whether the animal had already been registered previously, making identification and reunion much easier.",
+          ],
+        },
+        {
+          title: "My role",
+          paragraphs: [
+            "I worked in a team of 9 developers and was responsible for 100% of the application's frontend, building all interfaces and user flows.",
+            "My focus was ensuring a simple, clear, and accessible experience, prioritizing usability during a time of high emotional pressure.",
+          ],
+        },
+        {
+          title: "Challenges",
+          paragraphs: [
+            "The biggest challenge was designing an extremely simple UX for people who had never used a digital platform before, ensuring anyone could register or search for a pet effortlessly.",
+            "Another critical point was making quick decisions while the system was already live and evolving.",
+          ],
+        },
+        {
+          title: "Technologies",
+          paragraphs: [
+            "React, TypeScript, Radix Primitives, shadcn/ui, TanStack React Query, Axios, React Hook Form, Zod, Lucide React, Tailwind CSS, and React Router DOM.",
+          ],
+        },
+        {
+          title: "Result",
+          paragraphs: [
+            "The project had a real and meaningful impact. Approximately 100,000 people used the platform and over 76,000 pets were reunited with their families.",
+          ],
+        },
+        {
+          title: "Learnings",
+          paragraphs: [
+            "This project reinforced the importance of empathy, responsibility, simplicity, and real-world impact through code. I learned that in critical situations, fast decisions and staying focused on the right problem make all the difference.",
+          ],
+        },
+      ],
+    },
+    footer: {
+      heading: "Nice to see you here!",
+      desktopHint: "This site is best viewed on a desktop computer.",
+      copy: "Made with love © 2026 Leonardo Moreno",
+      copyChristmas: "Made with love 🎄 © 2026 Leonardo Moreno",
+    },
+    rightClick: "made with lots of love @2026💙",
+    rightClickChristmas: "made with lots of love 🎄 @2026💙",
+  },
+} as const;

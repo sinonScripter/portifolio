@@ -14,7 +14,7 @@
 
 .about-eyebrow {
   font-size: 0.85rem;
-  color: #888;
+  color: var(--muted);
   display: block;
   margin-bottom: 1rem;
 }
@@ -36,7 +36,7 @@
 .about-text p {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: #222;
+  color: var(--soft);
   margin-bottom: 1.5rem;
   max-width: 520px;
 }

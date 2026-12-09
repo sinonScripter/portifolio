@@ -1,8 +1,10 @@
 import "./globals.css";
 import { Inter } from "next/font/google";
 import Header from "../components/Header";
+import ChristmasEffects from "../components/ChristmasEffects";
 import Footer from "../components/Footer";
 import ViewTransitionProvider from "../components/ViewTransitionProvider";
+import { LanguageProvider } from "../components/LanguageProvider";
 import Script from "next/script";
 
 const inter = Inter({
@@ -16,16 +18,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" suppressHydrationWarning>
 
       <body className={inter.className}>
-        <Header />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();`,
+          }}
+        />
+        <LanguageProvider>
+          <ChristmasEffects />
+          <Header />
 
-        <ViewTransitionProvider>
-          {children}
-        </ViewTransitionProvider>
+          <ViewTransitionProvider>
+            {children}
+          </ViewTransitionProvider>
 
-        <Footer />
+          <Footer />
+        </LanguageProvider>
       </body>
       <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=G-Z3JG2E8KMV" />
       <Script

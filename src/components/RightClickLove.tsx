@@ -1,10 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useLanguage } from "./LanguageProvider";
+import { useChristmasSeason } from "../utils/christmas";
 
 export default function RightClickLove() {
   const [show, setShow] = useState(false);
   const [pos, setPos] = useState({ x: 0, y: 0 });
+  const { t } = useLanguage();
+  const isChristmas = useChristmasSeason();
 
   useEffect(() => {
     const handleContextMenu = (e: MouseEvent) => {
@@ -26,7 +30,7 @@ export default function RightClickLove() {
       className="love-message"
       style={{ top: pos.y, left: pos.x }}
     >
-      feito com muito amor @2026💙
+      {isChristmas ? t.rightClickChristmas : t.rightClick}
     </div>
   );
 }

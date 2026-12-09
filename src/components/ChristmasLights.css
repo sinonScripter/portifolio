@@ -1,0 +1,136 @@
+.christmas-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  pointer-events: none;
+  z-index: 1001;
+  overflow: hidden;
+}
+
+.christmas-wire {
+  position: absolute;
+  top: -10px;
+  left: -2%;
+  width: 104%;
+  height: 16px;
+  border-bottom: 1px solid rgba(100, 116, 139, 0.35);
+  border-radius: 50%;
+}
+
+[data-theme="dark"] .christmas-wire {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.christmas-bulbs {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 100%;
+  margin: 0;
+  padding: 0 16px;
+}
+
+.christmas-bulb {
+  position: relative;
+  width: 7px;
+  height: 11px;
+  margin-top: 5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  animation: bulb-twinkle 2.6s ease-in-out infinite;
+}
+
+.christmas-bulb::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 3.5px;
+  border-radius: 1px 1px 0 0;
+  background: #475569;
+}
+
+[data-theme="dark"] .christmas-bulb::before {
+  background: #64748b;
+}
+
+.christmas-bulb:nth-child(odd) {
+  margin-top: 4px;
+}
+
+.christmas-bulb:nth-child(even) {
+  margin-top: 6px;
+}
+
+.bulb-red {
+  background: #ef4444;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.55);
+}
+
+.bulb-gold {
+  background: #f59e0b;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.55);
+}
+
+.bulb-green {
+  background: #10b981;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.55);
+}
+
+.bulb-blue {
+  background: #38bdf8;
+  box-shadow: 0 2px 8px rgba(56, 189, 248, 0.55);
+}
+
+[data-theme="dark"] .bulb-red {
+  box-shadow: 0 2px 12px rgba(239, 68, 68, 0.85);
+}
+
+[data-theme="dark"] .bulb-gold {
+  box-shadow: 0 2px 12px rgba(251, 191, 36, 0.85);
+}
+
+[data-theme="dark"] .bulb-green {
+  box-shadow: 0 2px 12px rgba(52, 211, 153, 0.8);
+}
+
+[data-theme="dark"] .bulb-blue {
+  box-shadow: 0 2px 12px rgba(56, 189, 248, 0.85);
+}
+
+@keyframes bulb-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 768px) {
+  .christmas-lights {
+    height: 16px;
+  }
+
+  .christmas-bulb:nth-child(n + 11) {
+    display: none;
+  }
+
+  .christmas-bulb {
+    width: 6px;
+    height: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-bulb {
+    animation: none;
+    opacity: 0.9;
+  }
+}

@@ -27,7 +27,7 @@
   
   /* Estado ao scroll */
   .site-header.scrolled {
-    background: rgba(255, 255, 255, 0.85);
+    background: var(--header);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
   }
@@ -39,6 +39,39 @@
     text-decoration: none;
     color: inherit;
     white-space: nowrap;
+    display: inline-flex;
+    align-items: baseline;
+  }
+
+  .logo-l {
+    position: relative;
+    display: inline-block;
+  }
+
+  .santa-hat {
+    position: absolute;
+    top: -12px;
+    left: -8px;
+    width: 22px;
+    height: 22px;
+    pointer-events: none;
+    transform: rotate(-16deg);
+    transform-origin: 55% 82%;
+    filter: drop-shadow(0 1.5px 2.5px rgba(0, 0, 0, 0.18));
+    transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .logo:hover .santa-hat {
+    transform: rotate(-24deg) translateY(-1px) scale(1.06);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .santa-hat {
+      transition: none;
+    }
+    .logo:hover .santa-hat {
+      transform: rotate(-16deg);
+    }
   }
   
   /* Nav */
@@ -58,6 +91,80 @@
   
   .site-header nav a:hover {
     opacity: 1;
+  }
+
+  .header-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .lang-toggle {
+    height: 34px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: opacity 0.2s ease, background 0.2s ease;
+  }
+
+  .lang-toggle:hover {
+    opacity: 1;
+    background: var(--surface);
+  }
+
+  .lang-toggle svg,
+  .lang-flag {
+    width: 18px;
+    height: 12px;
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: opacity 0.2s ease, background 0.2s ease;
+  }
+
+  .theme-toggle:hover {
+    opacity: 1;
+    background: var(--surface);
+  }
+
+  .theme-toggle svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .theme-toggle .icon-sun {
+    display: none;
+  }
+
+  [data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+  }
+
+  [data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
   }
   
   /* =================================
@@ -108,6 +215,17 @@
   
     .site-header nav a {
       font-size: 0.9rem;
+    }
+
+    .lang-toggle {
+      height: 30px;
+      padding: 0 8px;
+      font-size: 0.72rem;
+    }
+
+    .theme-toggle {
+      width: 30px;
+      height: 30px;
     }
   }
   
