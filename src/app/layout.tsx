@@ -5,6 +5,7 @@ import ChristmasEffects from "../components/ChristmasEffects";
 import Footer from "../components/Footer";
 import ViewTransitionProvider from "../components/ViewTransitionProvider";
 import { LanguageProvider } from "../components/LanguageProvider";
+import SinonEasterEgg from "../components/SinonEasterEgg";
 import Script from "next/script";
 
 const inter = Inter({
@@ -28,6 +29,7 @@ export default function RootLayout({
         />
         <LanguageProvider>
           <ChristmasEffects />
+          <SinonEasterEgg />
           <Header />
 
           <ViewTransitionProvider>
