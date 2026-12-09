@@ -41,7 +41,7 @@ export default function ThemeToggle() {
     timers.current.push(
       window.setTimeout(() => {
         applyTheme(next);
-      }, 3500)
+      }, 1000)
     );
   }
 
