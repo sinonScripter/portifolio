@@ -1,3 +1,5 @@
+import { button } from "framer-motion/client";
+
 export type Language = "pt" | "en";
 
 export const translations = {
@@ -18,16 +20,17 @@ export const translations = {
       heroMediaAlt: "Animação visual",
       projects: {
         vyver: {
-          title: "Vyver",
-          meta: "Vyver · Shipped · 2024",
+          title: "MedGrupo",
+          meta: "MedGrupo · Private · 2025",
           description:
-            "Atuei no design e desenvolvimento de interfaces mobile, criando fluxos e componentes focados na experiência do usuário.",
-        },
+            "Desenvolvimento de funcionalidades e interfaces com Angular, TypeScript e NgRx. Integração com APIs REST e manutenção da plataforma Medsoft.",
+          },
         porto: {
           title: "Porto APP",
           meta: "Porto Seguro · Private · 2023",
           description:
             "Atuei no sistema interno Toaki Web, resolvendo chamados técnicos e implementando melhorias e novas funcionalidades para suporte operacional.",
+            button: "Ver projeto",    
         },
         anb: {
           title: "ANB Club",
@@ -40,6 +43,12 @@ export const translations = {
           meta: "Projeto Voluntário · Concept · 2024",
           description:
             "Projeto voluntário criado para ajudar vítimas do Rio Grande do Sul a localizar e reencontrar seus animais perdidos após as enchentes.",
+        },
+        medgrupo: {
+          title: "MedGrupo",
+          meta: "MedGrupo · Private · 2025/2026",
+          description:
+            "Desenvolvimento e evolução do MedSoft, plataforma educacional para residência médica, com Angular, TypeScript e NgRx.",
         },
       },
     },
@@ -164,11 +173,92 @@ export const translations = {
         },
       ],
     },
+    medgrupoCase: {
+      title: "MedSoft — Plataforma Educacional",
+      description:
+        "Case sobre minha atuação no MedSoft, plataforma educacional do MedGrupo voltada à preparação de médicos para provas de residência, com foco em evolução de produto, integrações e agilidade no atendimento às demandas do dia a dia.",
+      meta: ["Frontend Engineering", "MedGrupo/Falife", "Angular · TypeScript", "2025/2026"],
+      info: [
+        {
+          title: "Contexto",
+          lines: ["MedSoft / MedGrupo", "Plataforma educacional"],
+        },
+        {
+          title: "Meu papel",
+          lines: ["Front-end Developer Pleno", "Team Charizard"],
+        },
+        {
+          title: "Stack",
+          lines: ["Angular, TypeScript, NgRx", "AWS · REST APIs"],
+        },
+        {
+          title: "Impacto",
+          lines: ["Agilidade para professores", "Operação de conteúdo facilitada"],
+        },
+      ],
+      sections: [
+        {
+          title: "Contexto",
+          paragraphs: [
+            "O MedSoft é uma plataforma educacional do MedGrupo desenvolvida para apoiar médicos recém-formados na preparação para provas de residência médica. O produto reúne cursos e simulados em um ambiente digital que evolui continuamente.",
+            "A plataforma é composta por diferentes módulos, incluindo o ambiente administrativo (Admin) e o MedSoft, o que exige integrações consistentes e atenção ao funcionamento do fluxo como um todo.",
+          ],
+        },
+        {
+          title: "O problema",
+          paragraphs: [
+            "O desafio era evoluir uma plataforma já existente sem perder consistência entre módulos, entregando novas funcionalidades e correções com rapidez e qualidade.",
+            "Também havia demandas operacionais urgentes, como atualizações de conteúdo e ajustes necessários para que professores e alunos tivessem a experiência correta no momento certo.",
+          ],
+        },
+        {
+          title: "A solução",
+          paragraphs: [
+            "Desenvolvi a Tela de Ícones, funcionalidade que integra o ambiente administrativo (Admin) ao MedSoft, facilitando a gestão e o uso de ícones na plataforma.",
+            "Também atuei na atualização de fotos e informações de professores na AWS, refletindo as mudanças em tempo real na plataforma e garantindo que o conteúdo exibido estivesse sempre atualizado.",
+          ],
+        },
+        {
+          title: "Meu papel",
+          paragraphs: [
+            "Atuei como Front-end Developer Pleno no Team Charizard, desenvolvendo e mantendo funcionalidades com Angular, TypeScript e NgRx, além de integrar o front-end com APIs REST.",
+            "Trabalhei em colaboração com QA e desenvolvedores back-end, acompanhando demandas pelo Kanbanize e comunicação pelo Slack, com foco em resolver problemas com rapidez e clareza para o time e para os professores.",
+          ],
+        },
+        {
+          title: "Desafios",
+          paragraphs: [
+            "Um dos principais desafios foi lidar com demandas urgentes mantendo a qualidade das entregas, especialmente em períodos críticos da operação da plataforma.",
+            "Em dias de simulado, era comum ficar acordado até por volta da meia-noite para testar e validar os simulados assim que o banco virava, garantindo que tudo estivesse funcionando corretamente para os alunos.",
+          ],
+        },
+        {
+          title: "Tecnologias",
+          paragraphs: [
+            "Angular, TypeScript, NgRx, REST APIs, AWS, Git, Git Flow, Kanbanize e Slack.",
+          ],
+        },
+        {
+          title: "Resultado",
+          paragraphs: [
+            "As entregas trouxeram mais agilidade para a operação do conteúdo. A Tela de Ícones facilitou a criação de novos cursos e a atualização de fotos, tornando esse fluxo muito mais simples no dia a dia.",
+            "Passei a receber elogios recorrentes dos professores pela rapidez no atendimento e pela facilidade que as melhorias trouxeram, o que virou uma rotina de agradecimento pelo suporte e pelas entregas.",
+          ],
+        },
+        {
+          title: "Aprendizados",
+          paragraphs: [
+            "Esse trabalho reforçou a importância de ownership: acompanhar a entrega até o fim, especialmente em momentos críticos como a virada dos simulados.",
+            "Também fortaleceu minha comunicação com quem usa o produto e meu cuidado em equilibrar velocidade, qualidade e confiabilidade em uma plataforma que impacta diretamente estudantes e professores.",
+          ],
+        },
+      ],
+    },
     footer: {
-      heading: "Nice to see you here!",
+      heading: "Que bom te ver por aqui!",
       desktopHint: "Este site é melhor visualizado em um computador.",
-      copy: "Made with love © 2026 Leonardo Moreno",
-      copyChristmas: "Made with love 🎄 © 2026 Leonardo Moreno",
+      copy: "Feito com amor © 2026 Leonardo Moreno",
+      copyChristmas: "Feito com amor 🎄 © 2026 Leonardo Moreno",
     },
     leetcode: {
       eyebrow: "Diário de Humildade · LeetCode",
@@ -212,7 +302,7 @@ export const translations = {
       about: "About",
       resume: "Resume",
       switchToLangLabel: "Mudar site para português",
-      toggleButtonText: "PT",
+      toggleButtonText: "BR",
     },
     home: {
       heroGreeting: "Hi, I'm Leo, ",
@@ -245,6 +335,12 @@ export const translations = {
           meta: "Volunteer Project · Concept · 2024",
           description:
             "Volunteer project created to help victims of the Rio Grande do Sul floods locate and reunite with their lost pets.",
+        },
+        medgrupo: {
+          title: "MedGrupo",
+          meta: "MedGrupo · Private · 2025/2026",
+          description:
+            "Development and evolution of MedSoft, an educational platform for medical residency prep, built with Angular, TypeScript, and NgRx.",
         },
       },
     },
@@ -365,6 +461,87 @@ export const translations = {
           title: "Learnings",
           paragraphs: [
             "This project reinforced the importance of empathy, responsibility, simplicity, and real-world impact through code. I learned that in critical situations, fast decisions and staying focused on the right problem make all the difference.",
+          ],
+        },
+      ],
+    },
+    medgrupoCase: {
+      title: "MedSoft — Educational Platform",
+      description:
+        "A case study about my work on MedSoft, MedGrupo's educational platform for medical residency exam preparation, focused on product evolution, integrations, and fast response to day-to-day demands.",
+      meta: ["Frontend Engineering", "MedGrupo/Falife", "Angular · TypeScript", "2025/2026"],
+      info: [
+        {
+          title: "Context",
+          lines: ["MedSoft / MedGrupo", "Educational platform"],
+        },
+        {
+          title: "My role",
+          lines: ["Front-end Developer (Mid-level)", "Team Charizard"],
+        },
+        {
+          title: "Stack",
+          lines: ["Angular, TypeScript, NgRx", "AWS · REST APIs"],
+        },
+        {
+          title: "Impact",
+          lines: ["Faster support for instructors", "Simpler content operations"],
+        },
+      ],
+      sections: [
+        {
+          title: "Context",
+          paragraphs: [
+            "MedSoft is an educational platform by MedGrupo built to support recently graduated doctors preparing for medical residency exams. The product brings courses and mock exams together in a continuously evolving digital environment.",
+            "The platform is composed of different modules, including the Admin environment and MedSoft, which requires consistent integrations and attention to the end-to-end flow.",
+          ],
+        },
+        {
+          title: "The problem",
+          paragraphs: [
+            "The challenge was to evolve an existing platform without losing consistency across modules, delivering new features and fixes with both speed and quality.",
+            "There were also urgent operational demands, such as content updates and adjustments needed to ensure instructors and students had the right experience at the right time.",
+          ],
+        },
+        {
+          title: "The solution",
+          paragraphs: [
+            "I built the Icons Screen, a feature that connects the Admin environment to MedSoft, making it easier to manage and use icons across the platform.",
+            "I also handled updates to instructors' photos and information on AWS, reflecting changes in real time on the platform and ensuring the displayed content was always up to date.",
+          ],
+        },
+        {
+          title: "My role",
+          paragraphs: [
+            "I worked as a mid-level Front-end Developer on Team Charizard, building and maintaining features with Angular, TypeScript, and NgRx, and integrating the front end with REST APIs.",
+            "I collaborated closely with QA and back-end developers, tracking work in Kanbanize and communicating through Slack, with a focus on solving problems quickly and clearly for both the team and the instructors.",
+          ],
+        },
+        {
+          title: "Challenges",
+          paragraphs: [
+            "One of the main challenges was handling urgent requests while maintaining delivery quality, especially during critical periods of the platform's operation.",
+            "On mock-exam days, it was common to stay up until around midnight to test and validate the exams as soon as the database turned over, making sure everything worked correctly for the students.",
+          ],
+        },
+        {
+          title: "Technologies",
+          paragraphs: [
+            "Angular, TypeScript, NgRx, REST APIs, AWS, Git, Git Flow, Kanbanize, and Slack.",
+          ],
+        },
+        {
+          title: "Result",
+          paragraphs: [
+            "The deliveries brought more agility to content operations. The Icons Screen made it easier to create new courses and update photos, simplifying this workflow in day-to-day work.",
+            "I began receiving frequent praise from instructors for the fast response and for how much easier the improvements made their routine, which became a regular expression of appreciation for the support and deliveries.",
+          ],
+        },
+        {
+          title: "Learnings",
+          paragraphs: [
+            "This work reinforced the importance of ownership: seeing a delivery through to the end, especially during critical moments like the mock-exam turnover.",
+            "It also strengthened my communication with the people who use the product and my care in balancing speed, quality, and reliability on a platform that directly impacts students and instructors.",
           ],
         },
       ],

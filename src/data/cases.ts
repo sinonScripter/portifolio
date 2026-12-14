@@ -17,4 +17,10 @@ export const cases = [
       "Internal system for locating and dispatching technicians efficiently in real time.",
     slug: "toaki",
   },
+  {
+    title: "Medgrupo",
+    description:
+      "Educational platform for medical residency exam preparation, with continuous product evolution and integrations.",
+    slug: "medgrupo",
+  },
 ];

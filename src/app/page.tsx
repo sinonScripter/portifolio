@@ -43,32 +43,32 @@ export default function Home() {
       <section className="projects-section">
         <div className="projects-grid">
 
-          {/* Vyver */}
+
           <ScrollReveal delay={0.1}>
-            <Link href="/cases/vyver" className="project-link">
+            <Link href="/cases/medgrupo" className="project-link">
               <div
                 className="project-card"
-                style={{ viewTransitionName: "vyver-card" }}
+                style={{ viewTransitionName: "medgrupo-card" }}
               >
                 <div
                   className="project-media"
-                  style={{ viewTransitionName: "vyver-image" }}
+                  style={{ viewTransitionName: "medgrupo-image" }}
                 >
-                  <img src="/assets/Screenshot_1.png" alt="Vyver App" />
+                  <img src="/assets/medgrupo.webp" alt="MedGrupo" />
                 </div>
 
                 <div className="project-content">
                   <h3
                     className="project-title"
-                    style={{ viewTransitionName: "vyver-title" }}
+                    style={{ viewTransitionName: "medgrupo-title" }}
                   >
-                    {t.home.projects.vyver.title}
+                    {t.home.projects.medgrupo.title}
                   </h3>
 
-                  <span className="project-meta">{t.home.projects.vyver.meta}</span>
+                  <span className="project-meta">{t.home.projects.medgrupo.meta}</span>
 
                   <p className="project-description">
-                    {t.home.projects.vyver.description}
+                    {t.home.projects.medgrupo.description}
                   </p>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export default function Home() {
           {/* ANB Club */}
           <ScrollReveal delay={0.3}>
             <Link
-              href="https://www.anbclub.com.br/"
+              href="https://abpmodas.com.br/index.php?route=product/category&path=4_40"
               target="_blank"
               rel="noopener noreferrer"
               className="project-link"
