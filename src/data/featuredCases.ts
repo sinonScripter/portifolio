@@ -26,7 +26,7 @@ export const featuredCases = [
         "Contribuir para a evolução de uma plataforma educacional existente, desenvolvendo novas funcionalidades, mantendo interfaces e trabalhando com integrações entre o ambiente administrativo (Admin) e o MedSoft. Também era necessário garantir a consistência do gerenciamento de estados e colaborar com as etapas de validação das entregas.",
     },
 
-    role: {
+    roleDetails: {
       title: "Meu papel",
       content:
         "Atuei como Front-end Developer Pleno na equipe Team Charizard, sendo responsável pelo desenvolvimento e manutenção de funcionalidades utilizando Angular, TypeScript e NgRx. Trabalhei na integração com APIs REST, gerenciamento de estados, implementação de interfaces e correção de problemas, colaborando diretamente com QA e desenvolvedores back-end.",
