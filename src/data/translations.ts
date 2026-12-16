@@ -1,5 +1,3 @@
-import { button } from "framer-motion/client";
-
 export type Language = "pt" | "en";
 
 export const translations = {
